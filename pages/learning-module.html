@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore HEMORA blood donation and transfusion learning modules."
+    />
+
+    <title>Learning Module | HEMORA</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/pages/learning-module.css" />
+    <link rel="stylesheet" href="../css/pages/donation-module.css" />
+    <link rel="stylesheet" href="../css/pages/transfusion-module.css" />
+  </head>
+
+  <body>
+    <div id="site-header"></div>
+
+    <main class="module-page">
+      <!-- Module Header -->
+      <section class="module-hero">
+        <a href="learning-hub.html" class="back-to-hub">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M19 12H5m7 7-7-7 7-7"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          Back to Learning Hub
+        </a>
+
+        <div class="module-hero-content">
+          <div>
+            <span class="module-eyebrow" id="module-label"> MODULE 01 </span>
+
+            <h1 id="module-title">Blood Donation</h1>
+
+            <p id="module-description">
+              Learn the essentials of safe blood donation.
+            </p>
+          </div>
+
+          <div class="module-hero-icon" id="module-hero-icon">
+            <!-- Module SVG is inserted by JavaScript -->
+          </div>
+        </div>
+
+        <div class="module-overview-progress">
+          <div class="module-overview-info">
+            <div>
+              <strong>Your Progress</strong>
+              <span id="module-progress-text">0 of 5 topics completed</span>
+            </div>
+
+            <strong id="module-progress-percent">0%</strong>
+          </div>
+
+          <div class="module-progress-track">
+            <div id="module-progress-fill"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Learning Workspace -->
+      <section class="learning-workspace">
+        <!-- Sidebar -->
+        <aside class="topics-sidebar">
+          <div class="sidebar-heading">
+            <span class="sidebar-eyebrow">YOUR LEARNING PATH</span>
+            <h2>Module Topics</h2>
+          </div>
+
+          <div class="topics-list" id="topics-list">
+            <!-- Topics are inserted by JavaScript -->
+          </div>
+
+          <div class="sidebar-completion">
+            <div class="completion-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="m5 12 4 4L19 6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+
+            <div>
+              <strong id="sidebar-completion-count">0 / 5 Completed</strong>
+              <span>Keep going, one topic at a time.</span>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main Topic Content -->
+        <div class="topic-content-area">
+          <article class="topic-content-card">
+            <div class="topic-content-top">
+              <span class="topic-number" id="topic-number"> TOPIC 01 </span>
+
+              <span class="topic-completed-label" id="topic-completed-label">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="m5 12 4 4L19 6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                Completed
+              </span>
+            </div>
+
+            <h2 id="topic-title">Overview & Types of Donation</h2>
+
+            <p class="topic-introduction" id="topic-introduction">
+              Explore this topic and build your understanding step by step.
+            </p>
+
+            <div class="topic-divider"></div>
+
+            <div id="topic-body" class="topic-body">
+              <!-- Educational content will be rendered here -->
+            </div>
+
+            <div class="topic-actions">
+              <button
+                type="button"
+                class="complete-topic-button"
+                id="complete-topic-button"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="m5 12 4 4L19 6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                Mark as Completed
+              </button>
+            </div>
+          </article>
+
+          <!-- Previous / Next -->
+          <div class="topic-navigation">
+            <button
+              type="button"
+              class="topic-nav-button previous-button"
+              id="previous-topic"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M19 12H5m7 7-7-7 7-7"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+
+              <span>
+                <small>Previous Topic</small>
+                <strong>Previous</strong>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="topic-nav-button next-button"
+              id="next-topic"
+            >
+              <span>
+                <small>Next Topic</small>
+                <strong>Next</strong>
+              </span>
+
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M5 12h14m-7-7 7 7-7 7"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script type="module" src="../js/main.js"></script>
+    <script type="module" src="../js/pages/learning-module.js"></script>
+  </body>
+</html>

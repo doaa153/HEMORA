@@ -1,0 +1,707 @@
+/* =========================================
+   LEARNING HUB PAGE
+========================================= */
+
+.learning-hub-page {
+  --hub-red: #d94350;
+  --hub-red-dark: #bd3442;
+  --hub-navy: #192d46;
+  --hub-text: #26384d;
+  --hub-muted: #788697;
+  --hub-border: #e9edf2;
+  --hub-background: #f8fafc;
+
+  color: var(--hub-text);
+  overflow: hidden;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.learning-hero {
+  min-height: 490px;
+  padding: 75px 8%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 50px;
+  background:
+    radial-gradient(circle at 80% 20%, #fcebed 0, transparent 35%),
+    linear-gradient(120deg, #fff 0%, #fff9f9 100%);
+}
+
+.learning-hero-content {
+  max-width: 620px;
+  animation: hubFadeUp 0.8s ease both;
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--hub-red);
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 2px;
+}
+
+.eyebrow-line {
+  width: 27px;
+  height: 2px;
+  background: var(--hub-red);
+  border-radius: 5px;
+}
+
+.learning-hero h1 {
+  margin: 22px 0 18px;
+  color: var(--hub-navy);
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.13;
+  letter-spacing: -1.8px;
+}
+
+.learning-hero h1 span {
+  display: block;
+  color: var(--hub-red);
+}
+
+.learning-hero-content > p {
+  max-width: 510px;
+  margin-bottom: 30px;
+  color: var(--hub-muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.primary-btn,
+.module-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-decoration: none;
+  font-weight: 650;
+  transition: 0.3s ease;
+}
+
+.primary-btn {
+  padding: 14px 23px;
+  color: white;
+  background: var(--hub-red);
+  border-radius: 9px;
+  box-shadow: 0 8px 20px #d9435030;
+}
+
+.primary-btn:hover {
+  background: var(--hub-red-dark);
+  transform: translateY(-3px);
+}
+
+.primary-btn svg,
+.module-button svg {
+  width: 19px;
+  height: 19px;
+}
+
+/* =========================================
+   HERO ILLUSTRATION
+========================================= */
+
+.learning-hero-art {
+  min-height: 350px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: hubFadeIn 1s ease both;
+}
+
+.hero-circle {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.hero-circle-one {
+  width: 330px;
+  height: 330px;
+  background: #fbe5e8;
+}
+
+.hero-circle-two {
+  width: 245px;
+  height: 245px;
+  border: 1px solid #f1c8ce;
+}
+
+.hero-medical-card {
+  width: 220px;
+  height: 270px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border: 1px solid #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 20px 55px #253c5517;
+  transform: rotate(-4deg);
+}
+
+.hero-blood-illustration {
+  width: 160px;
+  height: 180px;
+}
+
+.hero-art-caption {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--hub-navy);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.caption-dot {
+  width: 7px;
+  height: 7px;
+  background: #49b98b;
+  border-radius: 50%;
+}
+
+.floating-badge {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 15px;
+  color: var(--hub-navy);
+  background: white;
+  border: 1px solid var(--hub-border);
+  border-radius: 12px;
+  box-shadow: 0 8px 25px #26384d12;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.floating-icon {
+  width: 29px;
+  height: 29px;
+  display: grid;
+  place-items: center;
+  color: var(--hub-red);
+  background: #fff0f1;
+  border-radius: 8px;
+}
+
+.floating-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.badge-top {
+  top: 45px;
+  right: 0;
+}
+
+.badge-bottom {
+  bottom: 35px;
+  left: 0;
+}
+
+/* =========================================
+   OVERALL PROGRESS
+========================================= */
+
+.overall-progress-section {
+  padding: 0 8%;
+  margin-top: -1px;
+}
+
+.overall-progress-card {
+  padding: 27px 32px;
+  background: white;
+  border: 1px solid var(--hub-border);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px #26384d08;
+}
+
+.progress-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.progress-heading-icon {
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  color: var(--hub-red);
+  background: #fff0f1;
+  border-radius: 12px;
+}
+
+.progress-heading-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.progress-heading h2 {
+  margin: 0 0 5px;
+  color: var(--hub-navy);
+  font-size: 17px;
+}
+
+.progress-heading p {
+  margin: 0;
+  color: var(--hub-muted);
+  font-size: 13px;
+}
+
+.progress-numbers {
+  margin: 24px 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.progress-numbers strong {
+  color: var(--hub-red);
+  font-size: 25px;
+}
+
+.progress-numbers span,
+.progress-footer {
+  color: var(--hub-muted);
+  font-size: 12px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 9px;
+  overflow: hidden;
+  background: #edf0f4;
+  border-radius: 20px;
+}
+
+.progress-fill {
+  width: 0;
+  height: 100%;
+  background: var(--hub-red);
+  border-radius: inherit;
+  transition: width 0.7s ease;
+}
+
+.progress-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 11px;
+}
+
+/* =========================================
+   MODULES SECTION
+========================================= */
+
+.learning-modules-section {
+  padding: 85px 8%;
+}
+
+.section-heading {
+  margin-bottom: 35px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.section-heading h2 {
+  margin: 11px 0 9px;
+  color: var(--hub-navy);
+  font-size: clamp(27px, 3vw, 35px);
+}
+
+.section-heading p {
+  margin: 0;
+  color: var(--hub-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.modules-count {
+  padding: 9px 13px;
+  color: var(--hub-red);
+  background: #fff0f1;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.modules-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* =========================================
+   MODULE CARDS
+========================================= */
+
+.module-card {
+  min-width: 0;
+  padding: 30px;
+  background: white;
+  border: 1px solid var(--hub-border);
+  border-radius: 17px;
+  box-shadow: 0 8px 28px #26384d08;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  animation: hubFadeUp 0.8s ease both;
+}
+
+.module-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px #26384d12;
+}
+
+.module-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.module-number {
+  padding: 8px 11px;
+  color: var(--hub-red);
+  background: #fff0f1;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+.transfusion-module .module-number {
+  color: #3276a8;
+  background: #edf6fc;
+}
+
+.module-icon {
+  width: 75px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+}
+
+.module-icon svg {
+  width: 48px;
+  height: 48px;
+}
+
+.donation-icon {
+  color: var(--hub-red);
+  background: #fff0f1;
+}
+
+.transfusion-icon {
+  color: #3276a8;
+  background: #edf6fc;
+}
+
+.module-category {
+  color: var(--hub-red);
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+}
+
+.transfusion-module .module-category {
+  color: #3276a8;
+}
+
+.module-card h3 {
+  margin: 9px 0 11px;
+  color: var(--hub-navy);
+  font-size: 25px;
+}
+
+.module-card-content > p {
+  min-height: 75px;
+  margin: 0;
+  color: var(--hub-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.module-topics {
+  margin: 22px 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--hub-text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.module-topics svg {
+  width: 19px;
+  height: 19px;
+  color: var(--hub-muted);
+}
+
+.module-progress {
+  padding: 17px 0;
+  border-top: 1px solid var(--hub-border);
+}
+
+.module-progress-info {
+  margin-bottom: 11px;
+  display: flex;
+  justify-content: space-between;
+  color: var(--hub-muted);
+  font-size: 12px;
+}
+
+.module-progress-info strong {
+  color: var(--hub-navy);
+}
+
+.module-track {
+  height: 7px;
+}
+
+.donation-fill {
+  background: var(--hub-red);
+}
+
+.transfusion-fill {
+  background: #4389b9;
+}
+
+.module-button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 13px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.donation-button {
+  color: white;
+  background: var(--hub-red);
+}
+
+.donation-button:hover {
+  background: var(--hub-red-dark);
+}
+
+.transfusion-button {
+  color: white;
+  background: #3276a8;
+}
+
+.transfusion-button:hover {
+  background: #245d88;
+}
+
+.module-button:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   LEARNING NOTE
+========================================= */
+
+.learning-note {
+  margin: 0 8% 75px;
+  padding: 22px 25px;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  background: #f2f7fb;
+  border: 1px solid #e5edf4;
+  border-radius: 13px;
+}
+
+.learning-note-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: #3276a8;
+  background: white;
+  border-radius: 11px;
+}
+
+.learning-note-icon svg {
+  width: 23px;
+  height: 23px;
+}
+
+.learning-note h3 {
+  margin: 0 0 5px;
+  color: var(--hub-navy);
+  font-size: 14px;
+}
+
+.learning-note p {
+  margin: 0;
+  color: var(--hub-muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes hubFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hubFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .learning-hero {
+    padding: 65px 6%;
+    gap: 20px;
+  }
+
+  .overall-progress-section,
+  .learning-modules-section {
+    padding-right: 6%;
+    padding-left: 6%;
+  }
+
+  .module-card {
+    padding: 23px;
+  }
+}
+
+@media (max-width: 700px) {
+  .learning-hero {
+    grid-template-columns: 1fr;
+    padding-top: 55px;
+    text-align: center;
+  }
+
+  .learning-hero-content {
+    margin: auto;
+  }
+
+  .learning-hero-content > p {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .section-eyebrow {
+    justify-content: center;
+  }
+
+  .learning-hero-art {
+    min-height: 320px;
+  }
+
+  .hero-circle-one {
+    width: 280px;
+    height: 280px;
+  }
+
+  .hero-circle-two {
+    width: 215px;
+    height: 215px;
+  }
+
+  .overall-progress-card {
+    padding: 22px;
+  }
+
+  .learning-modules-section {
+    padding-top: 65px;
+    padding-bottom: 60px;
+  }
+
+  .modules-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    align-items: start;
+  }
+
+  .module-card-content > p {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .learning-hero h1 {
+    font-size: 37px;
+  }
+
+  .progress-footer {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .progress-numbers {
+    align-items: start;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .section-heading {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .module-card {
+    padding: 21px;
+  }
+
+  .learning-note {
+    margin-right: 6%;
+    margin-left: 6%;
+    padding: 18px;
+    align-items: start;
+  }
+
+  .badge-top {
+    right: -5px;
+  }
+
+  .badge-bottom {
+    left: -5px;
+  }
+}

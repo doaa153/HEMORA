@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore blood donation and blood transfusion educational modules with HEMORA."
+    />
+
+    <title>Learning Hub | HEMORA</title>
+
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+
+    <!-- Page CSS -->
+    <link rel="stylesheet" href="../css/pages/learning-hub.css" />
+  </head>
+
+  <body>
+    <!-- Shared Navbar -->
+    <div id="site-header"></div>
+
+    <main class="learning-hub-page">
+      <!-- Hero Section -->
+      <section class="learning-hero">
+        <div class="learning-hero-content">
+          <span class="section-eyebrow">
+            <span class="eyebrow-line"></span>
+            HEMORA EDUCATION
+          </span>
+
+          <h1>
+            Explore. Learn.
+            <span>Make a Difference.</span>
+          </h1>
+
+          <p>
+            Discover essential knowledge about blood donation and transfusion
+            through simple, structured learning modules.
+          </p>
+
+          <a href="#learning-modules" class="primary-btn">
+            Explore Modules
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M5 12h14M13 6l6 6-6 6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <div class="learning-hero-art" aria-hidden="true">
+          <div class="hero-circle hero-circle-one"></div>
+          <div class="hero-circle hero-circle-two"></div>
+
+          <div class="hero-medical-card">
+            <svg viewBox="0 0 220 250" class="hero-blood-illustration">
+              <path
+                d="M110 18 C110 18 45 102 45 151
+                                 C45 190 74 220 110 220
+                                 C146 220 175 190 175 151
+                                 C175 102 110 18 110 18Z"
+                fill="#E94F5D"
+              />
+
+              <path
+                d="M110 47 C110 47 65 108 65 148
+                                 C65 176 85 197 110 197"
+                fill="none"
+                stroke="#FFB5BB"
+                stroke-width="9"
+                stroke-linecap="round"
+              />
+
+              <path
+                d="M92 137h36M110 119v36"
+                stroke="white"
+                stroke-width="9"
+                stroke-linecap="round"
+              />
+            </svg>
+
+            <div class="hero-art-caption">
+              <span class="caption-dot"></span>
+              Knowledge saves lives
+            </div>
+          </div>
+
+          <div class="floating-badge badge-top">
+            <span class="floating-icon">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+                <path
+                  d="m9 12 2 2 4-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            Safe Learning
+          </div>
+
+          <div class="floating-badge badge-bottom">
+            <span class="floating-icon">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 20s-8-4.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6.5-8 11-8 11Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            Learn to Save Lives
+          </div>
+        </div>
+      </section>
+
+      <!-- Overall Progress -->
+      <section class="overall-progress-section">
+        <div class="overall-progress-card">
+          <div class="progress-heading">
+            <div class="progress-heading-icon">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M4 19V5m0 14h16M8 15l3-4 3 2 5-7"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+
+            <div>
+              <h2>Your Learning Journey</h2>
+              <p>Track your progress across both modules.</p>
+            </div>
+          </div>
+
+          <div class="progress-numbers">
+            <strong id="overall-progress-percent">0%</strong>
+            <span id="overall-progress-count">0 of 10 topics completed</span>
+          </div>
+
+          <div class="progress-track">
+            <div class="progress-fill" id="overall-progress-bar"></div>
+          </div>
+
+          <div class="progress-footer">
+            <span>Keep learning, you're making progress!</span>
+            <span id="overall-progress-status">Just getting started</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Learning Modules -->
+      <section class="learning-modules-section" id="learning-modules">
+        <div class="section-heading">
+          <div>
+            <span class="section-eyebrow"> YOUR LEARNING PATH </span>
+            <h2>Choose Your Module</h2>
+            <p>
+              Start exploring a topic and build your knowledge step by step.
+            </p>
+          </div>
+
+          <span class="modules-count">02 MODULES</span>
+        </div>
+
+        <div class="modules-grid">
+          <!-- Module 01: Blood Donation -->
+          <article class="module-card donation-module">
+            <div class="module-card-top">
+              <span class="module-number">MODULE 01</span>
+
+              <span class="module-icon donation-icon">
+                <svg viewBox="0 0 64 64" aria-hidden="true">
+                  <path
+                    d="M32 5S12 29 12 41a20 20 0 0 0 40 0C52 29 32 5 32 5Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M32 29v18M23 38h18"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </div>
+
+            <div class="module-card-content">
+              <span class="module-category">DONATION BASICS</span>
+
+              <h3>Blood Donation</h3>
+
+              <p>
+                Understand the donation process, donor eligibility, different
+                donation types, and important safety guidelines.
+              </p>
+
+              <div class="module-topics">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M5 5h14v14H5zM9 9h6M9 13h6M9 17h3"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span>5 Learning Topics</span>
+              </div>
+
+              <div class="module-progress">
+                <div class="module-progress-info">
+                  <span>Module Progress</span>
+                  <strong id="donation-progress-count">0 / 5</strong>
+                </div>
+
+                <div class="progress-track module-track">
+                  <div
+                    class="progress-fill donation-fill"
+                    id="donation-progress-bar"
+                  ></div>
+                </div>
+              </div>
+
+              <a
+                href="learning-module.html?module=donation"
+                class="module-button donation-button"
+              >
+                Explore Module
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M5 12h14m-6-6 6 6-6 6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Module 02: Blood Transfusion -->
+          <article class="module-card transfusion-module">
+            <div class="module-card-top">
+              <span class="module-number">MODULE 02</span>
+
+              <span class="module-icon transfusion-icon">
+                <svg viewBox="0 0 64 64" aria-hidden="true">
+                  <path
+                    d="M21 8h22v31a11 11 0 0 1-22 0V8Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M21 29h22M27 39h10"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M32 50v6m0 0h-8m8 0h8"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </div>
+
+            <div class="module-card-content">
+              <span class="module-category">TRANSFUSION CARE</span>
+
+              <h3>Blood Transfusion</h3>
+
+              <p>
+                Explore blood components, transfusion procedures, nursing
+                responsibilities, and possible complications.
+              </p>
+
+              <div class="module-topics">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M5 5h14v14H5zM9 9h6M9 13h6M9 17h3"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span>5 Learning Topics</span>
+              </div>
+
+              <div class="module-progress">
+                <div class="module-progress-info">
+                  <span>Module Progress</span>
+                  <strong id="transfusion-progress-count">0 / 5</strong>
+                </div>
+
+                <div class="progress-track module-track">
+                  <div
+                    class="progress-fill transfusion-fill"
+                    id="transfusion-progress-bar"
+                  ></div>
+                </div>
+              </div>
+
+              <a
+                href="learning-module.html?module=transfusion"
+                class="module-button transfusion-button"
+              >
+                Explore Module
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M5 12h14m-6-6 6 6-6 6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Bottom Information -->
+      <section class="learning-note">
+        <div class="learning-note-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle
+              cx="12"
+              cy="12"
+              r="9"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            />
+            <path
+              d="M12 11v5m0-8h.01"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+        </div>
+
+        <div>
+          <h3>Learn at Your Own Pace</h3>
+          <p>
+            Your progress is saved on this device, so you can return to your
+            learning journey whenever you're ready.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <div id="site-footer"></div>
+
+    <!-- Shared JS -->
+    <script type="module" src="../js/main.js"></script>
+
+    <!-- Page JS -->
+    <script src="../js/pages/learning-hub.js"></script>
+  </body>
+</html>

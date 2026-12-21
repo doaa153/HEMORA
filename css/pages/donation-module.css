@@ -1,0 +1,1094 @@
+/* Blood Donation module-specific styles.
+   Loaded alongside learning-module.css; scoped to the donation module. */
+body[data-module="donation"] .module-page {
+  --module-red: #d94350;
+  --module-red-dark: #bd3442;
+  --module-navy: #192d46;
+  --module-text: #26384d;
+}
+
+body[data-module="donation"] .topic-body {
+  color: #26384d;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+body[data-module="donation"] .topic-body p,
+body[data-module="donation"] .topic-body li {
+  color: #334e68;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+body[data-module="donation"] .topic-body h3 {
+  font-size: clamp(19px, 2vw, 23px);
+  line-height: 1.4;
+}
+
+body[data-module="donation"] .topic-body h4 {
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+/* =========================================
+   TOPIC 01 - OVERVIEW & TYPES
+========================================= */
+
+.lesson-section {
+  margin-bottom: 38px;
+}
+
+.lesson-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 17px;
+}
+
+.lesson-section-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: var(--module-red);
+  background: #fff0f1;
+  border-radius: 11px;
+}
+
+.lesson-section-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.lesson-kicker {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--module-red);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.lesson-section-heading h3 {
+  margin: 0;
+  color: var(--module-navy);
+  font-size: 19px;
+}
+
+.lesson-paragraph {
+  margin: 0 0 20px;
+  color: var(--module-muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* Blood Components */
+
+.blood-components-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.blood-component-card {
+  min-width: 0;
+  padding: 17px 12px;
+  background: #fbfcfe;
+  border: 1px solid var(--module-border);
+  border-radius: 11px;
+  transition: 0.25s ease;
+}
+
+.blood-component-card:hover {
+  transform: translateY(-4px);
+  border-color: #efb7bd;
+  box-shadow: 0 8px 20px #26384d0a;
+}
+
+.component-illustration {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  margin-bottom: 13px;
+}
+
+.component-illustration svg {
+  width: 32px;
+  height: 32px;
+}
+
+.component-rbc {
+  color: #d94350;
+  background: #fff0f1;
+}
+
+.component-wbc {
+  color: #6679c9;
+  background: #eff1ff;
+}
+
+.component-platelets {
+  color: #d99b35;
+  background: #fff6e6;
+}
+
+.component-plasma {
+  color: #bc8c35;
+  background: #fff7df;
+}
+
+.blood-component-card h4 {
+  margin: 0 0 7px;
+  color: var(--module-navy);
+  font-size: 12px;
+}
+
+.blood-component-card p {
+  margin: 0;
+  color: var(--module-muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* Definition */
+
+.definition-panel {
+  padding: 21px;
+  background: #fff8f8;
+  border: 1px solid #f8e5e7;
+  border-radius: 12px;
+}
+
+.definition-panel > p {
+  margin: 0;
+  color: var(--module-text);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.definition-highlight {
+  margin-top: 17px;
+  padding: 13px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: white;
+  border-radius: 9px;
+  color: var(--module-red-dark);
+}
+
+.definition-highlight svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+}
+
+.definition-highlight span {
+  color: var(--module-text);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* Donation Methods */
+
+.donation-methods-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.donation-method-card {
+  padding: 20px;
+  border: 1px solid var(--module-border);
+  border-radius: 12px;
+  background: white;
+  transition: 0.25s ease;
+}
+
+.donation-method-card:hover {
+  border-color: #efb7bd;
+  box-shadow: 0 8px 22px #26384d0a;
+}
+
+.method-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 17px;
+}
+
+.method-number {
+  color: #c3cbd5;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.method-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+}
+
+.method-icon svg {
+  width: 34px;
+  height: 34px;
+}
+
+.method-icon-bag {
+  color: var(--module-red);
+  background: #fff0f1;
+}
+
+.method-icon-machine {
+  color: #6679c9;
+  background: #eff1ff;
+}
+
+.donation-method-card h4 {
+  margin: 0 0 10px;
+  color: var(--module-navy);
+  font-size: 15px;
+}
+
+.donation-method-card > p {
+  min-height: 90px;
+  margin: 0 0 17px;
+  color: var(--module-muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.method-detail {
+  padding: 12px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border-top: 1px solid var(--module-border);
+}
+
+.method-detail strong {
+  color: var(--module-navy);
+  font-size: 10px;
+}
+
+.method-detail span {
+  color: var(--module-muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* Apheresis Types */
+
+.apheresis-types-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.apheresis-type-item {
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #fbfcfe;
+  border: 1px solid var(--module-border);
+  border-radius: 10px;
+}
+
+.apheresis-type-index {
+  width: 33px;
+  height: 33px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: var(--module-red);
+  background: #fff0f1;
+  border-radius: 9px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.apheresis-type-item > div {
+  flex: 1;
+}
+
+.apheresis-type-item h4 {
+  margin: 0 0 5px;
+  color: var(--module-navy);
+  font-size: 12px;
+}
+
+.apheresis-type-item p {
+  margin: 0;
+  color: var(--module-muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.apheresis-type-tag {
+  padding: 6px 9px;
+  color: #6679c9;
+  background: #eff1ff;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Key Takeaway */
+
+.lesson-takeaway {
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  background: #f2f7fc;
+  border: 1px solid #e4edf6;
+  border-radius: 12px;
+}
+
+.takeaway-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: #537da7;
+  background: white;
+  border-radius: 11px;
+}
+
+.takeaway-icon svg {
+  width: 23px;
+  height: 23px;
+}
+
+.lesson-takeaway h3 {
+  margin: 0 0 7px;
+  color: var(--module-navy);
+  font-size: 14px;
+}
+
+.lesson-takeaway p {
+  margin: 0;
+  color: var(--module-muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.lesson-disclaimer {
+  margin: 17px 0 0;
+  color: var(--module-muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .blood-components-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .donation-methods-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .donation-method-card > p {
+    min-height: auto;
+  }
+
+  .apheresis-type-item {
+    flex-wrap: wrap;
+  }
+
+  .apheresis-type-item > div {
+    min-width: 65%;
+  }
+
+  .apheresis-type-tag {
+    margin-left: 46px;
+  }
+
+  .lesson-section-heading h3 {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   TOPIC CONTENT - TYPOGRAPHY IMPROVEMENT
+========================================= */
+
+/* Main topic title */
+.topic-content-card > h2 {
+  font-size: 30px;
+  line-height: 1.4;
+}
+
+/* Section headings */
+.lesson-section-heading h3 {
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+/* General paragraphs */
+.lesson-paragraph,
+.definition-panel > p {
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* Blood component cards */
+.blood-component-card h4 {
+  font-size: 14px;
+}
+
+.blood-component-card p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Definition highlight */
+.definition-highlight span {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Donation method cards */
+.donation-method-card h4 {
+  font-size: 17px;
+}
+
+.donation-method-card > p {
+  font-size: 14px;
+  line-height: 1.9;
+  min-height: auto;
+}
+
+.method-detail strong {
+  font-size: 13px;
+}
+
+.method-detail span {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Apheresis */
+.apheresis-type-item h4 {
+  font-size: 15px;
+}
+
+.apheresis-type-item p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.apheresis-type-tag {
+  font-size: 11px;
+}
+
+/* Key takeaway */
+.lesson-takeaway h3 {
+  font-size: 16px;
+}
+
+.lesson-takeaway p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* Small labels */
+.lesson-kicker {
+  font-size: 10px;
+}
+
+.lesson-disclaimer {
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+  .topic-content-card > h2 {
+    font-size: 24px;
+  }
+
+  .lesson-section-heading h3 {
+    font-size: 18px;
+  }
+
+  .lesson-paragraph,
+  .definition-panel > p {
+    font-size: 14px;
+  }
+
+  .donation-method-card > p {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   TOPICS 02-05
+========================================= */
+
+.eligibility-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.eligibility-card {
+  padding: 16px;
+  background: #fbfcfe;
+  border: 1px solid var(--module-border);
+  border-radius: 11px;
+}
+
+.eligibility-card > span {
+  color: var(--module-red);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.eligibility-card h4 {
+  margin: 9px 0 6px;
+  color: var(--module-navy);
+  font-size: 15px;
+}
+
+.eligibility-card p {
+  margin: 0;
+  color: var(--module-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.lesson-note {
+  margin-top: 20px;
+  padding: 16px 18px;
+  background: #f2f7fc;
+  border-left: 3px solid #6387ad;
+  border-radius: 8px;
+}
+
+.lesson-note strong {
+  color: var(--module-navy);
+  font-size: 14px;
+}
+
+.lesson-note p {
+  margin: 6px 0 0;
+  color: var(--module-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Deferral */
+
+.deferral-card {
+  margin-bottom: 15px;
+  padding: 20px;
+  border: 1px solid var(--module-border);
+  border-radius: 12px;
+}
+
+.deferral-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.deferral-symbol {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: #fff0f1;
+  color: var(--module-red);
+  border-radius: 10px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.deferral-heading h4 {
+  margin: 0 0 4px;
+  color: var(--module-navy);
+  font-size: 16px;
+}
+
+.deferral-heading p {
+  margin: 0;
+  color: var(--module-muted);
+  font-size: 12px;
+}
+
+.deferral-card ul {
+  margin: 17px 0 0;
+  padding-left: 22px;
+}
+
+.deferral-card li {
+  padding: 5px 0;
+  color: var(--module-text);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Donation Procedure */
+
+.procedure-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.procedure-step {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding-bottom: 22px;
+}
+
+.procedure-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 38px;
+  bottom: 0;
+  width: 2px;
+  background: #f0dadd;
+}
+
+.procedure-number {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: var(--module-red);
+  background: #fff0f1;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.procedure-step h4 {
+  margin: 3px 0 5px;
+  color: var(--module-navy);
+  font-size: 15px;
+}
+
+.procedure-step p {
+  margin: 0;
+  color: var(--module-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Knowledge Check */
+
+.quiz-question {
+  margin-bottom: 17px;
+  padding: 18px;
+  border: 1px solid var(--module-border);
+  border-radius: 11px;
+}
+
+.quiz-question h4 {
+  margin: 0 0 13px;
+  color: var(--module-navy);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.quiz-options button {
+  padding: 11px 13px;
+  border: 1px solid var(--module-border);
+  border-radius: 8px;
+  background: #fbfcfe;
+  color: var(--module-text);
+  text-align: left;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.quiz-options button:not(:disabled):hover {
+  border-color: #e5a1a8;
+  background: #fff7f8;
+}
+
+.quiz-options button.is-correct,
+.quiz-options button.show-correct {
+  border-color: #8bc9ad;
+  background: #eff9f3;
+  color: #21845f;
+}
+
+.quiz-options button.is-wrong {
+  border-color: #e5a1a8;
+  background: #fff1f2;
+  color: #bd3442;
+}
+
+.quiz-options button:disabled {
+  cursor: default;
+}
+
+.quiz-feedback {
+  margin: 10px 0 0;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.quiz-feedback.is-correct {
+  color: #21845f;
+}
+
+.quiz-feedback.is-wrong {
+  color: #bd3442;
+}
+
+.quiz-result {
+  padding: 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: #f2f7fc;
+  border-radius: 10px;
+}
+
+.quiz-result strong {
+  color: var(--module-navy);
+  font-size: 16px;
+}
+
+.quiz-result span {
+  color: var(--module-muted);
+  font-size: 12px;
+}
+
+@media (max-width: 650px) {
+  .eligibility-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 400px) {
+  .eligibility-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+#topic-title {
+  scroll-margin-top: 100px;
+}
+
+/* Readability and interaction refinements */
+body[data-module="donation"] .lesson-paragraph,
+body[data-module="donation"] .eligibility-card p,
+body[data-module="donation"] .lesson-note p,
+body[data-module="donation"] .deferral-card p,
+body[data-module="donation"] .procedure-step p,
+body[data-module="donation"] .blood-component-card p,
+body[data-module="donation"] .donation-method-card > p,
+body[data-module="donation"] .method-detail span,
+body[data-module="donation"] .apheresis-type-item p,
+body[data-module="donation"] .lesson-takeaway p,
+body[data-module="donation"] .definition-panel > p {
+  color: #334e68;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+body[data-module="donation"] .blood-component-card h4,
+body[data-module="donation"] .eligibility-card h4,
+body[data-module="donation"] .deferral-card h4,
+body[data-module="donation"] .procedure-step h4,
+body[data-module="donation"] .apheresis-type-item h4 {
+  font-size: 17px;
+}
+
+body[data-module="donation"] .blood-component-card,
+body[data-module="donation"] .donation-method-card,
+body[data-module="donation"] .eligibility-card,
+body[data-module="donation"] .deferral-card,
+body[data-module="donation"] .apheresis-type-item {
+  transition:
+    transform 0.22s ease,
+    border-color 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+body[data-module="donation"] .blood-component-card:hover,
+body[data-module="donation"] .donation-method-card:hover,
+body[data-module="donation"] .eligibility-card:hover,
+body[data-module="donation"] .deferral-card:hover {
+  transform: translateY(-3px);
+  border-color: #e8a2aa;
+  box-shadow: 0 10px 24px rgba(25, 45, 70, 0.08);
+}
+
+body[data-module="donation"] .lesson-disclaimer {
+  color: #405b75;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  body[data-module="donation"] .blood-components-grid,
+  body[data-module="donation"] .eligibility-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  body[data-module="donation"] .donation-methods-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 430px) {
+  body[data-module="donation"] .blood-components-grid,
+  body[data-module="donation"] .eligibility-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   FULL RESPONSIVE - BLOOD DONATION MODULE
+========================================= */
+
+/* Prevent horizontal overflow */
+.topic-content-card,
+.topic-content-area,
+.topic-body,
+.donation-method-card,
+.blood-component-card,
+.eligibility-card,
+.deferral-card {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.topic-body img,
+.topic-body video,
+.topic-body iframe {
+  max-width: 100%;
+}
+
+/* Main content grids */
+.blood-components-grid,
+.eligibility-grid,
+.donation-methods-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  gap: 14px;
+}
+
+.blood-component-card,
+.eligibility-card,
+.donation-method-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.donation-method-card > p {
+  min-height: auto;
+}
+
+/* Flexible content */
+.apheresis-type-item,
+.deferral-heading,
+.lesson-section-heading,
+.lesson-takeaway {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.apheresis-type-item {
+  flex-wrap: wrap;
+}
+
+.apheresis-type-item > div {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+
+.apheresis-type-tag {
+  white-space: normal;
+  max-width: 100%;
+}
+
+.lesson-paragraph,
+.definition-panel > p,
+.eligibility-card p,
+.lesson-note p {
+  overflow-wrap: anywhere;
+}
+
+/* Tables and long content */
+.topic-body table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.topic-body pre {
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   TABLET - 900px
+========================================= */
+
+@media (max-width: 900px) {
+  .blood-components-grid,
+  .eligibility-grid,
+  .donation-methods-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .donation-method-card {
+    padding: 16px;
+  }
+
+  .lesson-section-heading h3 {
+    font-size: 19px;
+  }
+}
+
+/* =========================================
+   MOBILE - 600px
+========================================= */
+
+@media (max-width: 600px) {
+  .blood-components-grid,
+  .eligibility-grid,
+  .donation-methods-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .donation-method-card,
+  .blood-component-card,
+  .eligibility-card,
+  .deferral-card {
+    padding: 15px;
+  }
+
+  .topic-content-card > h2 {
+    font-size: 23px;
+    line-height: 1.4;
+  }
+
+  .lesson-section-heading h3 {
+    font-size: 18px;
+  }
+
+  .lesson-paragraph,
+  .definition-panel > p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .donation-method-card h4 {
+    font-size: 16px;
+  }
+
+  .donation-method-card > p {
+    font-size: 13px;
+  }
+
+  .method-detail {
+    gap: 5px;
+  }
+
+  .method-detail strong,
+  .method-detail span {
+    font-size: 12px;
+  }
+
+  .apheresis-type-item {
+    padding: 13px;
+    gap: 10px;
+  }
+
+  .apheresis-type-item > div {
+    flex-basis: 100%;
+  }
+
+  .apheresis-type-tag {
+    margin-left: 0;
+    font-size: 11px;
+  }
+
+  .lesson-takeaway {
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .lesson-takeaway h3 {
+    font-size: 15px;
+  }
+
+  .lesson-takeaway p {
+    font-size: 13px;
+  }
+
+  .lesson-note {
+    padding: 14px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE - 400px
+========================================= */
+
+@media (max-width: 400px) {
+  .topic-content-card > h2 {
+    font-size: 21px;
+  }
+
+  .lesson-section-heading h3 {
+    font-size: 16px;
+  }
+
+  .donation-method-card,
+  .blood-component-card,
+  .eligibility-card,
+  .deferral-card {
+    padding: 12px;
+  }
+
+  .apheresis-type-item {
+    padding: 11px;
+  }
+
+  .lesson-takeaway {
+    flex-direction: column;
+  }
+
+  .definition-panel {
+    padding: 13px;
+  }
+}
