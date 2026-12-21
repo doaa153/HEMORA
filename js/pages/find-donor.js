@@ -41,6 +41,14 @@ function donorCard(donor) {
         <span class="blood-badge">${donor.bloodGroup}</span>
       </div>
 
+      <p class="donor-age">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M4 21c.5-4.5 3.5-7 8-7s7.5 2.5 8 7"/>
+        </svg>
+        ${donor.age} years old
+      </p>
+
       <p class="donor-location">
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/>
